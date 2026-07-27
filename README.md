@@ -14,7 +14,7 @@
 A Discord bot designed specifically for the  **Chinese-Speaking** League of Legends esports community, helping fans closely follow their favorite professional players and teams.
 
 **📈 Project Status**
-*   **Servers:** Actively serving **200+** Discord communities.
+*   **Servers:** Actively serving **400+** Discord communities.
   
 *   **Verification:** Officially **Verified by Discord**.
     
@@ -26,7 +26,7 @@ A Discord bot designed specifically for the  **Chinese-Speaking** League of Lege
 
 📺 Live Stream Notifications: Integrates with platforms like SOOP and CHZZK to instantly notify the community the moment a pro player goes live.
 
-🏆 Global Esports Match Schedules: Provides daily automated reminders and results for LCK and international tournaments (such as MSI and Worlds).
+🏆 Global Esports Match Schedules: Provides daily automated reminders and results for all major regional leagues and international tournaments (such as MSI and Worlds).
 
 
 
@@ -40,8 +40,8 @@ A Discord bot designed specifically for the  **Chinese-Speaking** League of Lege
 2. **Match VOD Integration**
    Add direct VOD links to the post-match results, allowing fans to easily catch up on the games they missed without searching manually.
 
-3. **Global Region Expansion**
-   Currently focused on the LCK, we plan to bring our full suite of features—match schedules, pro player in-game alerts, and live stream notifications—to other major regions (such as LPL, LEC, LCP, CBLOL, and LCS).
+3. **Global Pro Player Tracking Expansion**
+  While our match schedule notifications currently support all major regional leagues globally, our pro player in-game alerts and live stream tracking are currently focused exclusively on the LCK. We plan to expand these    tracking features to pro players in other major regions (such as LPL, LEC, LCP, CBLOL, and LCS) in the future.
 
 ## Screenshots in Action
 ### 📅 Daily Match Reminders for Tracked Teams
