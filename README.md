@@ -16,7 +16,7 @@ A Discord bot designed specifically for the  **Chinese-Speaking** League of Lege
 **📈 Project Status**
 *   **Servers:** Actively serving **400+** Discord communities.
   
-*   **Verification:** Officially **Verified by Discord**.
+*   **Commands:** Fully supports Discord Slash Commands.
     
 
 
