@@ -14,7 +14,7 @@
 A Discord bot designed specifically for the  **Chinese-Speaking** League of Legends esports community, helping fans closely follow their favorite professional players and teams.
 
 **📈 Project Status**
-*   **Servers:** Actively serving **400+** Discord communities.
+*   **Servers:** Actively serving **600+** Discord communities.
   
 *   **Commands:** Fully supports Discord Slash Commands.
     
