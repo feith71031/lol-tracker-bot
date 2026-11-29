@@ -11,31 +11,33 @@ By inviting the Bot to your Discord server or using its commands, you agree to t
 We highly value the privacy of our users and servers. The Bot collects only the absolute minimum amount of data required to maintain its core functionalities.
 
 ### 1. Data We Collect
-When you use configuration commands in your server (such as `!setchannel`, `!setteam`, `!setplay`, `!setlive`), the Bot records the following data in its local database:
-*   **Discord Server Information:** Guild ID, Channel ID, and the Role ID selected to be pinged/mentioned.
-*   **Tracking Target Information:** LCK team codes, Riot IDs (including name and tag), streaming platforms (SOOP / CHZZK), and streamer IDs configured by the administrator for tracking.
-*   **The Bot absolutely does not collect, record, or store any user text conversations, voice records, personal account information, or other private data.**
+When server administrators use configuration commands (such as `/setchannel`, `/setteam`, `/setplay`, `/setlive`, `/language`), the Bot records the following data in its local database:
+*   **Discord Server Information:** Guild ID, Channel IDs, the Role IDs selected to be mentioned, and the server's language preference.
+*   **Tracking Target Information:** Team codes from the supported leagues, and the pro players and streamers selected for tracking (Riot IDs, streaming platforms and channel IDs).
+*   **Operational Logs:** The Bot keeps technical logs to stay running reliably. When the Bot joins a server, the log records the server's name and ID. When a command fails, the error report records the command name, the server's name and ID, and the name and ID of the user who ran it, so the developer can fix the problem. Logs are used only for debugging.
+*   **The Bot does not request Discord's Message Content permission, so it cannot read the messages in your server. It does not collect, record, or store any text conversations, voice data, personal account information, or other private data.**
 
 ### 2. How We Use the Data
-The data we collect is used solely for the following single purpose:
+The data we collect is used only for the following purposes:
 *   To determine and execute automated push notifications (sending match schedules, in-game statuses, and live stream alerts to your designated Discord channel).
 *   To ping the corresponding roles based on your configuration when sending notifications.
+*   To troubleshoot and fix errors in the Bot (operational logs only).
 
 ### 3. Data Sharing and Protection
-*   **No Sharing or Selling:** We will absolutely not sell, exchange, or share your server configurations or tracking lists with any third parties.
+*   **No Sharing or Selling:** We will absolutely not sell, exchange, or share your server configurations, tracking lists, or operational logs with any third parties.
 *   **Local Storage:** All data is securely stored in a local SQLite database where the Bot operates.
 
 ### 4. Third-Party Services and APIs
 To retrieve game and live stream information, the Bot sends the tracked Riot IDs and Streamer IDs to the following third-party services (we do not send any Discord user data to them):
-*   Riot Games API & LoLEsports API
-*   OP.GG (including its internal API) / Fow.kr
+*   Riot Games API, Data Dragon & LoLEsports API
+*   OP.GG
 *   SOOP Live API / CHZZK (Naver) API
 
 ### 5. Data Deletion and Modification
-*   Server administrators can remove specific tracking targets from the database at any time via Bot commands (e.g., reconfiguring to "no players selected" or unchecking them).
-*   If you kick the Bot from your Discord server, we also provide a service to manually clear the corresponding Guild ID data. You can contact the developer using the contact information below.
+*   Server administrators can remove specific tracking targets from the database at any time via Bot commands (e.g., unchecking them in the setup menus, or using `/remove`).
+*   If you kick the Bot from your Discord server, your server's settings are not deleted automatically. We provide a service to manually clear the corresponding Guild ID data. You can contact the developer using the contact information below.
 
-*(Last Updated: June 2026)*
+*(Last Updated: November 2026)*
 
 ---
 
@@ -52,7 +54,7 @@ The core functions of this Bot heavily rely on public data and APIs from third-p
 ### 3. Usage Restrictions and Guidelines
 You agree to abide by the following guidelines when using the Bot:
 *   **No Abuse:** Do not use malicious scripts, send massive amounts of commands, or otherwise conduct denial-of-service attacks or consume the Bot's server resources.
-*   **Permission Responsibility:** Configuration commands (e.g., `!setplay`) are restricted to server "Administrators" by default. Server owners should properly manage their server permissions; the developer is not responsible for unexpected configuration changes made by unauthorized users.
+*   **Permission Responsibility:** Configuration commands (e.g., `/setplay`) are restricted to server "Administrators" by default. Server owners should properly manage their server permissions; the developer is not responsible for unexpected configuration changes made by unauthorized users.
 
 ### 4. Service Termination
 The developer reserves the right to modify, suspend, or permanently terminate part or all of the Bot's services at any time without prior notice. If a server is found to be maliciously abusing the Bot, the developer reserves the right to blacklist the server and refuse to provide services.
@@ -68,4 +70,4 @@ If you have any questions about this *Privacy Policy & Terms of Service*, or nee
 *   **Discord:** `feithjjju`
 *   **[Support Discord](https://discord.com/invite/UrKYbDysp3)**
 
-*(Last Updated: June 2026)*
+*(Last Updated: November 2026)*
