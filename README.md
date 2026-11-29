@@ -45,36 +45,35 @@ A Discord bot built for the **Chinese-speaking** League of Legends esports commu
    Notify servers before a pro player's announced stream begins, based on teams' official stream schedules.
 
 ## Screenshots in Action
+*Screenshots show the English interface. Notifications that need a live match (daily reminders, match alerts) are illustrations, as there are no matches during the off-season.*
+
 ### 📅 Daily Match Reminders for Tracked Teams
-![Daily Reminder](172959.png)
+<img src="images/daily_en.png" alt="Daily match reminder" width="430">
 
-### 🏆 Esports Match Start Alerts
-💡 **Note:** If a match is currently live, an official broadcast link will be included.
+### 🏆 Esports Match Start & Result Alerts
+💡 **Note:** Live matches include a button to the official broadcast. Scores and winners are hidden behind spoiler tags.
 
-![Match Start Demo](172537.png)
+<img src="images/match_en.png" alt="Match start and result alerts" width="470">
 
 ### 🏆 Team Schedule Inquiry
-💡 **Note:** If a match is currently live, an official broadcast link will be included.
-
-![Schedule Inquiry Demo](172831.png)
+<img src="images/match_en_T1.png" alt="Team schedule inquiry: /match T1" width="406">
 
 ### 🌐 Regional League Matches Inquiry
-💡 **Note:** If a match is currently live, an official broadcast link will be included.
+<img src="images/match_en_LCK.png" alt="Regional league inquiry: /match LCK" width="403">
 
-![regional matches Demo](193145.png)
+### 🏆 Tournament Schedule Inquiry
+<img src="images/match_en_worlds.png" alt="Tournament inquiry: /match Worlds" width="419">
 
 ### 🌍 International Tournament Tracker
-💡 **Note:** If a match is currently live, an official broadcast link will be included.
+<img src="images/match_en_intl.png" alt="International events: /intl" width="434">
 
-![Intl Tournament Demo](172114.png)
+💡 **Note:** If a match is currently live, schedule inquiries include an official broadcast link.
 
 ### 🎮 Pro Player In-Game Alerts (Ranked & Other Modes)
-![In-Game Tracking Demo](173313.png)
-![In-Game Tracking Demo](173257.png)
+<img src="images/game_en.png" alt="Pro player in-game alerts" width="420">
 
 ### 📺 Pro Player Live Stream Notifications (Online / Offline)
-![Live Stream Demo](173116.png)
-![Live Stream Demo](173130.png)
+<img src="images/live_en.png" alt="Live stream notifications" width="560">
 
 ## [📜 Read our Privacy Policy & Terms of Service](privacy-and-terms.md)
 
