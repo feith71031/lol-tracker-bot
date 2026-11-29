@@ -11,37 +11,38 @@
 
 ### About the Project
 
-A Discord bot designed specifically for the  **Chinese-Speaking** League of Legends esports community, helping fans closely follow their favorite professional players and teams.
+A Discord bot built for the **Chinese-speaking** League of Legends esports community, with full **English interface** support, helping fans closely follow their favorite professional players and teams.
 
 **📈 Project Status**
-*   **Servers:** Actively serving **600+** Discord communities.
-  
-*   **Commands:** Fully supports Discord Slash Commands.
-    
+*   **Servers:** Actively serving **1,000+** Discord communities and **10,000+** users.
+*   **Commands:** Built entirely on Discord Slash Commands.
+*   **Languages:** Traditional Chinese and English, switchable per server with `/language`.
 
 
 ### Key Features
 
-🎮 Pro Player In-Game & Rank Tracking: Powered by the Riot API, the bot continuously monitors pro players' accounts. It sends real-time notifications to Discord servers when a player starts a game, including details like the picked champion and game mode.
+🎮 **Pro Player In-Game & Rank Tracking:** Powered by the Riot API, the bot continuously monitors pro players' accounts. It sends real-time notifications to Discord servers when a player starts a game, including details like the picked champion and game mode. Tracked teammates who join the same game are announced together.
 
-📺 Live Stream Notifications: Integrates with platforms like SOOP and CHZZK to instantly notify the community the moment a pro player goes live.
+📺 **Live Stream Notifications:** Integrates with platforms like SOOP and CHZZK to instantly notify the community the moment a pro player goes live, and again when the stream ends.
 
-🏆 Global Esports Match Schedules: Provides daily automated reminders and results for all major regional leagues and international tournaments (such as MSI and Worlds).
+🏆 **Global Esports Match Schedules:** Provides daily automated reminders and results for all major regional leagues and international tournaments (such as MSI and Worlds).
+
+🎖️ **Retired & Free Agent Players:** Selected retired pros and free agents can be tracked alongside the current LCK rosters.
 
 
 
-## 🚀 Future Roadmap 
+## 🚀 Future Roadmap
 
-*Please note: To ensure server stability and avoid rate limits, the following exciting features will be gradually rolled out once our **Riot Production API** application is approved.*
+*Please note: To ensure server stability and avoid rate limits, the following features will be gradually rolled out once our **Riot Production API** application is approved.*
 
-1. **Tracking for Retired & Free Agent Players**
-   Expand our tracking roster to include legendary retired pros and current free agents, providing notifications for their solo queue games and live streams.
+1. **Global Pro Player Tracking Expansion**
+   While our match schedule notifications already support all major regional leagues, our pro player in-game alerts and live stream tracking currently focus on the LCK. We plan to expand these tracking features to pro players in other major regions (such as LPL, LEC, LCP, CBLOL, and LCS).
 
 2. **Match VOD Integration**
    Add direct VOD links to the post-match results, allowing fans to easily catch up on the games they missed without searching manually.
 
-3. **Global Pro Player Tracking Expansion**
-  While our match schedule notifications currently support all major regional leagues globally, our pro player in-game alerts and live stream tracking are currently focused exclusively on the LCK. We plan to expand these    tracking features to pro players in other major regions (such as LPL, LEC, LCP, CBLOL, and LCS) in the future.
+3. **Stream Schedule Previews**
+   Notify servers before a pro player's announced stream begins, based on teams' official stream schedules.
 
 ## Screenshots in Action
 ### 📅 Daily Match Reminders for Tracked Teams
