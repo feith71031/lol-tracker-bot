@@ -25,7 +25,7 @@ A Discord bot built for the **Chinese-speaking** League of Legends esports commu
 
 📺 **Live Stream Notifications:** Integrates with platforms like SOOP and CHZZK to instantly notify the community the moment a pro player goes live, and again when the stream ends.
 
-⏰ **Stream Previews:** When a team or player announces a stream time, the bot posts a heads-up before the stream starts. Each server chooses how early (or turns it off) with `/setpreview`, and anyone can see upcoming streams with `/preview`.
+⏰ **Stream Previews:** Based on the stream times teams announce, the bot posts a heads-up before each stream starts. Each server chooses how early (or turns it off) with `/setpreview`, and anyone can see upcoming streams with `/preview`.
 
 🏆 **Global Esports Match Schedules:** Provides daily automated reminders and results for all major regional leagues and international tournaments (such as MSI and Worlds).
 
